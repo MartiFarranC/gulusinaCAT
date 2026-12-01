@@ -1,8 +1,8 @@
 {
-  "fecha": "30/11/2026 17:23:28",
+  "fecha": "01/12/2026 08:08:59",
   "catalunya": {
-    "g95": 1.34,
-    "dsl": 1.577,
+    "g95": 1.334,
+    "dsl": 1.568,
     "n": 54
   },
   "marques": {
@@ -68,28 +68,28 @@
     },
     "elf": {
       "nom": "Elf (Dyneff)",
-      "g95": 1.34,
-      "dsl": 1.577,
+      "g95": 1.317,
+      "dsl": 1.545,
       "n": 8,
       "rang": {
         "g95": [
-          1.34,
-          1.34
+          1.317,
+          1.317
         ],
         "dsl": [
-          1.577,
-          1.577
+          1.545,
+          1.545
         ]
       },
       "barata": {
         "g95": {
-          "preu": 1.34,
+          "preu": 1.317,
           "municipi": "Santa Coloma",
           "lat": 42.49621,
           "lon": 1.49994
         },
         "dsl": {
-          "preu": 1.577,
+          "preu": 1.545,
           "municipi": "Santa Coloma",
           "lat": 42.49621,
           "lon": 1.49994
@@ -98,28 +98,28 @@
     },
     "moeve": {
       "nom": "Moeve (Cepsa)",
-      "g95": 1.34,
-      "dsl": 1.577,
+      "g95": 1.317,
+      "dsl": 1.545,
       "n": 7,
       "rang": {
         "g95": [
-          1.34,
-          1.34
+          1.317,
+          1.317
         ],
         "dsl": [
-          1.577,
-          1.577
+          1.545,
+          1.545
         ]
       },
       "barata": {
         "g95": {
-          "preu": 1.34,
+          "preu": 1.317,
           "municipi": "Santa Coloma",
           "lat": 42.49624,
           "lon": 1.50662
         },
         "dsl": {
-          "preu": 1.577,
+          "preu": 1.545,
           "municipi": "Santa Coloma",
           "lat": 42.49624,
           "lon": 1.50662
@@ -188,28 +188,28 @@
     },
     "altres": {
       "nom": "Independents i altres",
-      "g95": 1.359,
-      "dsl": 1.594,
+      "g95": 1.351,
+      "dsl": 1.583,
       "n": 3,
       "rang": {
         "g95": [
-          1.34,
+          1.317,
           1.369
         ],
         "dsl": [
-          1.577,
+          1.545,
           1.605
         ]
       },
       "barata": {
         "g95": {
-          "preu": 1.34,
+          "preu": 1.317,
           "municipi": "Sant Julià de Lòria",
           "lat": 42.4551,
           "lon": 1.48636
         },
         "dsl": {
-          "preu": 1.577,
+          "preu": 1.545,
           "municipi": "Sant Julià de Lòria",
           "lat": 42.4551,
           "lon": 1.48636
