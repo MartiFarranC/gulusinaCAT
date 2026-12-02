@@ -1,35 +1,35 @@
 {
-  "fecha": "01/12/2026 10:46:23",
+  "fecha": "02/12/2026 05:47:39",
   "catalunya": {
-    "g95": 1.334,
-    "dsl": 1.568,
-    "n": 54
+    "g95": 1.323,
+    "dsl": 1.556,
+    "n": 55
   },
   "marques": {
     "totalenergies": {
       "nom": "TotalEnergies",
-      "g95": 1.342,
-      "dsl": 1.575,
+      "g95": 1.317,
+      "dsl": 1.551,
       "n": 15,
       "rang": {
         "g95": [
-          1.342,
-          1.342
+          1.317,
+          1.317
         ],
         "dsl": [
-          1.575,
-          1.575
+          1.551,
+          1.551
         ]
       },
       "barata": {
         "g95": {
-          "preu": 1.342,
+          "preu": 1.317,
           "municipi": "Sant Julià de Lòria",
           "lat": 42.47681,
           "lon": 1.4908
         },
         "dsl": {
-          "preu": 1.575,
+          "preu": 1.551,
           "municipi": "Sant Julià de Lòria",
           "lat": 42.47681,
           "lon": 1.4908
@@ -38,31 +38,31 @@
     },
     "bp": {
       "nom": "BP",
-      "g95": 1.337,
-      "dsl": 1.577,
+      "g95": 1.328,
+      "dsl": 1.561,
       "n": 12,
       "rang": {
         "g95": [
-          1.335,
-          1.337
+          1.323,
+          1.335
         ],
         "dsl": [
-          1.575,
-          1.577
+          1.553,
+          1.575
         ]
       },
       "barata": {
         "g95": {
-          "preu": 1.335,
-          "municipi": "Canillo",
-          "lat": 42.57958,
-          "lon": 1.64006
+          "preu": 1.323,
+          "municipi": "Santa Coloma",
+          "lat": 42.49899,
+          "lon": 1.50557
         },
         "dsl": {
-          "preu": 1.575,
-          "municipi": "Canillo",
-          "lat": 42.57958,
-          "lon": 1.64006
+          "preu": 1.553,
+          "municipi": "Santa Coloma",
+          "lat": 42.49899,
+          "lon": 1.50557
         }
       }
     },
@@ -158,28 +158,28 @@
     },
     "shell": {
       "nom": "Shell",
-      "g95": 1.337,
-      "dsl": 1.576,
+      "g95": 1.316,
+      "dsl": 1.554,
       "n": 4,
       "rang": {
         "g95": [
-          1.337,
-          1.337
+          1.316,
+          1.316
         ],
         "dsl": [
-          1.576,
-          1.576
+          1.554,
+          1.554
         ]
       },
       "barata": {
         "g95": {
-          "preu": 1.337,
+          "preu": 1.316,
           "municipi": "Sant Julià de Lòria",
           "lat": 42.45503,
           "lon": 1.48697
         },
         "dsl": {
-          "preu": 1.576,
+          "preu": 1.554,
           "municipi": "Sant Julià de Lòria",
           "lat": 42.45503,
           "lon": 1.48697
@@ -188,12 +188,12 @@
     },
     "altres": {
       "nom": "Independents i altres",
-      "g95": 1.351,
-      "dsl": 1.583,
-      "n": 3,
+      "g95": 1.343,
+      "dsl": 1.576,
+      "n": 4,
       "rang": {
         "g95": [
-          1.317,
+          1.316,
           1.369
         ],
         "dsl": [
@@ -203,10 +203,10 @@
       },
       "barata": {
         "g95": {
-          "preu": 1.317,
-          "municipi": "Sant Julià de Lòria",
-          "lat": 42.4551,
-          "lon": 1.48636
+          "preu": 1.316,
+          "municipi": "Encamp",
+          "lat": null,
+          "lon": null
         },
         "dsl": {
           "preu": 1.545,
