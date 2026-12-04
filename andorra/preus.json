@@ -1,8 +1,8 @@
 {
-  "fecha": "03/12/2026 21:55:11",
+  "fecha": "04/12/2026 06:40:00",
   "catalunya": {
     "g95": 1.318,
-    "dsl": 1.55,
+    "dsl": 1.549,
     "n": 55
   },
   "marques": {
@@ -188,31 +188,31 @@
     },
     "altres": {
       "nom": "Independents i altres",
-      "g95": 1.324,
-      "dsl": 1.559,
+      "g95": 1.319,
+      "dsl": 1.547,
       "n": 4,
       "rang": {
         "g95": [
-          1.316,
+          1.299,
           1.345
         ],
         "dsl": [
-          1.545,
+          1.499,
           1.59
         ]
       },
       "barata": {
         "g95": {
-          "preu": 1.316,
-          "municipi": "Encamp",
-          "lat": null,
-          "lon": null
+          "preu": 1.299,
+          "municipi": "Andorra la Vella",
+          "lat": 42.50502,
+          "lon": 1.51526
         },
         "dsl": {
-          "preu": 1.545,
-          "municipi": "Sant Julià de Lòria",
-          "lat": 42.4551,
-          "lon": 1.48636
+          "preu": 1.499,
+          "municipi": "Andorra la Vella",
+          "lat": 42.50502,
+          "lon": 1.51526
         }
       }
     }
