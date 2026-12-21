@@ -1,35 +1,35 @@
 {
-  "fecha": "21/12/2026 01:15:34",
+  "fecha": "21/12/2026 13:28:41",
   "catalunya": {
-    "g95": 1.312,
-    "dsl": 1.466,
+    "g95": 1.311,
+    "dsl": 1.46,
     "n": 55
   },
   "marques": {
     "totalenergies": {
       "nom": "TotalEnergies",
-      "g95": 1.32,
-      "dsl": 1.477,
+      "g95": 1.314,
+      "dsl": 1.457,
       "n": 15,
       "rang": {
         "g95": [
-          1.32,
-          1.32
+          1.314,
+          1.314
         ],
         "dsl": [
-          1.477,
-          1.477
+          1.457,
+          1.457
         ]
       },
       "barata": {
         "g95": {
-          "preu": 1.32,
+          "preu": 1.314,
           "municipi": "Sant Julià de Lòria",
           "lat": 42.47681,
           "lon": 1.4908
         },
         "dsl": {
-          "preu": 1.477,
+          "preu": 1.457,
           "municipi": "Sant Julià de Lòria",
           "lat": 42.47681,
           "lon": 1.4908
