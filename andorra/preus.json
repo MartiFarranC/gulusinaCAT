@@ -1,5 +1,5 @@
 {
-  "fecha": "22/12/2026 03:35:21",
+  "fecha": "22/12/2026 13:19:33",
   "catalunya": {
     "g95": 1.311,
     "dsl": 1.46,
@@ -189,7 +189,7 @@
     "altres": {
       "nom": "Independents i altres",
       "g95": 1.316,
-      "dsl": 1.484,
+      "dsl": 1.477,
       "n": 4,
       "rang": {
         "g95": [
@@ -197,7 +197,7 @@
           1.347
         ],
         "dsl": [
-          1.456,
+          1.429,
           1.558
         ]
       },
@@ -209,10 +209,10 @@
           "lon": 1.51526
         },
         "dsl": {
-          "preu": 1.456,
-          "municipi": "Encamp",
-          "lat": null,
-          "lon": null
+          "preu": 1.429,
+          "municipi": "Andorra la Vella",
+          "lat": 42.50502,
+          "lon": 1.51526
         }
       }
     }
