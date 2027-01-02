@@ -1,9 +1,9 @@
 {
-  "fecha": "01/01/2027 21:57:34",
+  "fecha": "02/01/2027 02:51:00",
   "catalunya": {
     "g95": 1.355,
-    "dsl": 1.443,
-    "n": 55
+    "dsl": 1.442,
+    "n": 54
   },
   "marques": {
     "totalenergies": {
@@ -188,25 +188,25 @@
     },
     "altres": {
       "nom": "Independents i altres",
-      "g95": 1.35,
-      "dsl": 1.452,
-      "n": 4,
+      "g95": 1.355,
+      "dsl": 1.437,
+      "n": 3,
       "rang": {
         "g95": [
-          1.335,
+          1.349,
           1.36
         ],
         "dsl": [
           1.429,
-          1.498
+          1.444
         ]
       },
       "barata": {
         "g95": {
-          "preu": 1.335,
-          "municipi": "el Pas de la Casa",
-          "lat": 42.54666,
-          "lon": 1.73066
+          "preu": 1.349,
+          "municipi": "Andorra la Vella",
+          "lat": 42.50502,
+          "lon": 1.51526
         },
         "dsl": {
           "preu": 1.429,
